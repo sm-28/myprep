@@ -54,22 +54,22 @@ Assess each vacancy against actual scope, decision rights, budget ownership, org
 
 ## 3. Phase 1: Ten target companies
 
-The next 10 company slots are intentionally unassigned. Add them only when new information emerges through research, networking, recruiter conversations or market opportunities.
+The top 10 are now locked as the active target list, based on the user's revised ranking. The remaining 20 companies from the original 30-company candidate universe are a reserve pool, not active priorities. Revisit them only if research, networking, recruiter conversations or market opportunities justify a change.
 
 | Priority | Company | Market location | Strategic fit to investigate | Role families to investigate | Status |
 |---:|---|---|---|---|---|
-| 1 | Google | Dubai / UAE presence to verify | Cloud, enterprise AI, platform and engineering leadership | Engineering leadership, cloud and AI leadership | Not researched |
-| 2 | Microsoft | Dubai | Azure, enterprise AI, cloud transformation | Cloud engineering, AI and digital transformation | Not researched |
-| 3 | Amazon Web Services (AWS) | Dubai | Cloud architecture, enterprise adoption, AI platforms | Cloud / engineering leadership, professional services leadership | Not researched |
-| 4 | G42 | Abu Dhabi | AI infrastructure, enterprise AI, data platforms | AI engineering, platform and technology leadership | Not researched |
-| 5 | M42 | Abu Dhabi | Healthcare AI, health data and digital transformation | Technology, AI and data leadership | Not researched |
-| 6 | PureHealth | Abu Dhabi | Healthcare platforms, enterprise technology and AI | Digital transformation, technology and data leadership | Not researched |
-| 7 | Emirates Group | Dubai | Enterprise platforms, cloud, AI and mission-critical systems | Technology, platform and engineering leadership | Not researched |
-| 8 | DP World | Dubai | Data platforms, automation and enterprise transformation | Technology, data and digital transformation leadership | Not researched |
-| 9 | Careem | Dubai | Digital platforms, data, AI and engineering organisation | Engineering and platform leadership | Not researched |
-| 10 | Property Finder | Dubai | Data, AI, product engineering and platform architecture | Engineering, data and technology leadership | Not researched |
+| 1 | Emaar | Dubai | Real estate, hospitality, smart communities and digital property ecosystems | Technology, engineering, AI and digital transformation leadership | Shortlisted; research pending |
+| 2 | M42 | Abu Dhabi | Healthcare AI, health data, diagnostics and digital health | Healthcare technology, AI, data and platform leadership | Shortlisted; research pending |
+| 3 | Emirates Group | Dubai | Aviation, travel, enterprise platforms and mission-critical operations | Engineering, platform, enterprise technology and transformation leadership | Shortlisted; research pending |
+| 4 | Majid Al Futtaim | Dubai | Retail, malls, property, customer platforms and digital commerce | Technology, data, AI and digital transformation leadership | Shortlisted; research pending |
+| 5 | Aldar | Abu Dhabi | Real estate, communities, smart infrastructure and property technology | Technology, engineering and digital transformation leadership | Shortlisted; research pending |
+| 6 | Core42 | Abu Dhabi | Sovereign cloud, AI infrastructure and enterprise platforms | Cloud, AI infrastructure, platform and engineering leadership | Shortlisted; research pending |
+| 7 | G42 | Abu Dhabi | AI ecosystem, advanced technology, data and AI platforms | AI, data, platform and technology leadership | Shortlisted; research pending |
+| 8 | DP World | Dubai | Ports, logistics, global trade and intelligent supply chains | Engineering, data, platform and digital transformation leadership | Shortlisted; research pending |
+| 9 | PureHealth | Abu Dhabi | Healthcare ecosystem, digital health, data and AI | Healthcare technology, AI, data and transformation leadership | Shortlisted; research pending |
+| 10 | Etihad Airways | Abu Dhabi | Aviation, travel, digital operations and enterprise technology | Technology, platform, engineering and transformation leadership | Shortlisted; research pending |
 
-**Geography note:** G42, M42 and PureHealth are Abu Dhabi opportunities. They remain in scope because of their relevance to the user's healthcare, enterprise technology and AI experience. The search is UAE-focused, with Dubai as the primary market.
+**Geography note:** This is a UAE-wide shortlist, not a Dubai-only list. Emaar, Emirates Group, Majid Al Futtaim and DP World are Dubai-based priorities; M42, Aldar, Core42, G42, PureHealth and Etihad are Abu Dhabi-based priorities. Abu Dhabi opportunities remain in scope because of their relevance to the user's healthcare, enterprise technology and AI interests.
 
 **Research discipline:** The list is an initial hypothesis, not a verified list of current vacancies or confirmed hiring mandates. For each company, verify local organisational presence, engineering footprint, relevant business units, leadership structure, open roles, work location and visa/sponsorship conditions.
 
@@ -174,11 +174,11 @@ The purpose of content is to demonstrate relevant thinking to the people and org
 
 | Theme | Audience relevance | Example angles |
 |---|---|---|
-| Enterprise AI transformation | Google, Microsoft, AWS, G42 | Moving from experimentation to enterprise adoption; operating models; AI economics |
+| Enterprise AI transformation | G42, Core42, Emaar | Moving from experimentation to enterprise adoption; operating models; AI economics |
 | Healthcare AI and data platforms | M42, PureHealth | Regulated data, interoperability, governance and practical scaling of AI |
-| Platform engineering and cloud strategy | Microsoft, AWS, Emirates Group, Careem | Platform adoption, reliability, developer experience and cloud value |
-| Enterprise automation and intelligent operations | DP World, Emirates Group | Data-led operations, workflow intelligence and responsible automation |
-| AI-enabled product and engineering organisations | Careem, Property Finder | AI in product engineering, SDLC transformation and platform leverage |
+| Platform engineering and cloud strategy | Emirates Group, DP World, Emaar | Platform adoption, reliability, developer experience and cloud value |
+| Enterprise automation and intelligent operations | DP World, Emirates Group, Etihad | Data-led operations, workflow intelligence and responsible automation |
+| AI-enabled product and engineering organisations | Majid Al Futtaim, Emaar, Aldar | AI in product engineering, SDLC transformation and platform leverage |
 
 ### Existing ideas to assess for use
 
@@ -241,7 +241,7 @@ For each article or post:
 - Apply selectively to well-matched roles.
 - Prepare role-specific leadership stories and interview cases.
 - Review response rates and adjust target companies or role families.
-- Add new companies to the reserved 10 slots only when supported by evidence.
+- Promote a reserve-pool company only when research or market feedback provides a clear reason to change the locked top 10.
 
 ## 9. Progress dashboard
 
@@ -270,11 +270,11 @@ Use this section as the running record. Add the newest update at the top.
 ### 17 December 2026 - Programme defined
 
 - Agreed to focus on 10 initial target companies.
-- Reserved the next 10 company slots for discoveries during research and networking.
+- Locked the active top 10: Emaar, M42, Emirates Group, Majid Al Futtaim, Aldar, Core42, G42, DP World, PureHealth and Etihad. Accenture remains outside the top 10 and is not an active target.
 - Agreed to research six initial executive search / recruitment firms.
 - Agreed to build a company-led network, engage with relevant posts and publish targeted thought leadership.
 - Created this document as the single plan and progress record.
-- **Next action:** Begin detailed research on Google, the first priority company.
+- **Next action:** Begin detailed research on Emaar, the first priority company, including its UAE technology organisation, D33 relevance and realistic Director-level opportunities.
 
 ### Subsequent updates
 
@@ -282,7 +282,7 @@ _Add dated entries here after each work session. Record completed actions, findi
 
 ## 11. Decision log and guardrails
 
-- Start with 10 companies only; keep 10 additional slots open.
+- Lock the 10 active target companies; keep the remaining 20 companies from the original shortlist as a reserve pool.
 - Prioritise role scope and leadership responsibility over title.
 - Treat Dubai as the primary market while including strategically relevant Abu Dhabi employers.
 - Research actual local teams and opportunities before investing heavily in outreach.
