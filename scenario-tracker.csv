@@ -1,7 +1,7 @@
 scenario_id,scenario,status,knowledge,judgment,articulation,validation,notes
 1,Enterprise AI Transformation,Day 1 completed; continue Day 2,Yellow,Green/Yellow,Yellow,Transfer validation pending,"Strong business-first framing, current-state assessment, phased prioritization, architecture readiness, risk and capacity trade-offs. IMPACT framework established. Improve financial quantification, decision thresholds, governance and concise executive recommendations."
 2,Enterprise AI Platform,Not started,Not assessed,Not assessed,Not assessed,Pending,
-3,Modernizing Legacy Enterprise Systems,Not started,Not assessed,Not assessed,Not assessed,Pending,
+3,Modernizing Legacy Enterprise Systems,In progress,Yellow,Green/Yellow,Yellow,Pending,"Good assessment-first judgment, low-risk savings sequencing, regulatory constraint handling, black-box discovery/containment and ROI discipline. Technical modernization patterns and quantified financial case remain untested."
 4,Enterprise Data Strategy,Not started,Not assessed,Not assessed,Not assessed,Pending,
 5,Cloud Transformation and Financial Optimization,Not started,Not assessed,Not assessed,Not assessed,Pending,
 6,Engineering Organization Transformation,Not started,Not assessed,Not assessed,Not assessed,Pending,
