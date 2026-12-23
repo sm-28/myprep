@@ -56,3 +56,41 @@ Apply IMPACT to a different enterprise problem, preferably legacy modernization 
 
 ## Daily notes
 - 2026-12-21 to 2026-12-22: Day 1 enterprise AI transformation scenarios and IMPACT framework completed.
+
+
+## Day 2: Legacy Modernization and Financial Defense (in progress)
+
+### Completed in this session
+- Established a current-spend baseline as the first step, including technology, third-party licensing and other operating costs.
+- Identified low-risk savings levers before migration: duplicate license cleanup, tool consolidation, vendor consolidation and contract renegotiation.
+- Clarified the savings baseline as the previous year's spend.
+- Sequenced modernization around low-risk opportunities while protecting business operations.
+- Planned around an 18-month regulatory lock on one critical application: progress the other applications first and prepare the locked application in parallel for a later migration wave.
+- For a security black-box application, proposed discovery before deciding: map users, data flows, interfaces, dependencies and business logic.
+- Compared keep, contain, refactor and replace options; recognized that rebuilding without business knowledge creates material risk.
+- Identified containment as a fallback when business logic and knowledgeable owners cannot be recovered, with tightly controlled access and added security.
+- Established a modernization decision principle: require evidence of ROI, lower risk and easier operations before investing.
+- Identified ease of maintenance and developer confidence in making changes as benefits to assess.
+- Practiced organizing work around risks, dependencies, stakeholders, costs and phased execution.
+- Practiced people leadership and behavioral interview stories: technical foundations and team autonomy; Buildathon/SPARK influence; architecture conflict resolution; influencing a manager; Raceview redevelopment under ambiguity; performance coaching; and Optum client-onboarding process improvement.
+
+### Day 2 strengths observed
+- Starts with assessment and evidence rather than assuming migration is the answer.
+- Recognizes no-regret savings before disruptive technology changes.
+- Sequences work to realize returns while respecting regulatory constraints.
+- Balances short-term delivery with long-term architecture and operational risk.
+- Shows empathy and structured diagnosis in performance management.
+- Has several distinct leadership stories beyond a single project.
+
+### Remaining Day 2 work
+- Work through a quantified modernization business case: TCO, payback, NPV, phased savings and sensitivity analysis.
+- Compare retain/contain, refactor, re-platform and replace using explicit decision criteria.
+- Validate architecture patterns and modernization sequencing across a portfolio.
+- Complete an integrated executive simulation with a clear recommendation and measurable decision thresholds.
+
+### Provisional Day 2 status
+- Progress: approximately 60–65% of the planned Day 2 work.
+- Knowledge: Yellow (technical depth in modernization patterns and financial modeling still needs validation).
+- Judgment: Green/Yellow (strong assessment-first, risk-aware sequencing; needs quantified trade-offs).
+- Articulation: Yellow (clear substance; continue tightening recommendations and evidence).
+- This is a session-level coaching assessment, not a formal interview score.
